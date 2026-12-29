@@ -41,7 +41,7 @@ def ll4(x: InputT, hill_slope: float, bottom: float, top: float, ec50: float) ->
     Returns:
         Response for each dose in x.
     """
-    return bottom + (top - bottom) / (1 + 10 ** (hill_slope * (np.log10(ec50) - np.log10(x))))  # type: ignore[no-any-return]
+    return bottom + (top - bottom) / (1 + 10 ** (hill_slope * (np.log10(ec50) - np.log10(x))))
 
 
 @dataclass
